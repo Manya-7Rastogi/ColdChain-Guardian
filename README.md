@@ -83,3 +83,9 @@ ColdChain_Guardian/
 ## Author
 
 Developed as an Embedded Systems project using ESP32 and ESP-IDF.
+
+## Circuit Diagram
+
+The following image shows the Wokwi circuit setup of ColdChain Guardian.
+
+![ColdChain Guardian Circuit](coldchain_circuit.png)
